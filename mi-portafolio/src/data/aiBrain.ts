@@ -34,16 +34,17 @@ Durante su estancia en la compañía logró:
 - **Metodologías Ágiles:** Trabajo activo bajo el marco de trabajo Scrum en equipos multidisciplinarios, utilizando Git, GitHub y GitLab para el control de versiones.`
   },
   {
-    keywords: ['sena', 'estudios', 'educacion', 'formacion', 'titulo', 'tecnologo', 'tecnologia', 'estudio'],
-    response: `🎓 **Educación y Formación Académica:**
+    keywords: ['sena', 'estudios', 'educacion', 'formacion', 'titulo', 'tecnologo', 'tecnologia', 'estudio', 'certificado', 'certificados', 'certificaciones', 'diploma'],
+    response: `🎓 **Educación y Certificaciones Oficiales (SENA):**
 
-Rubén Darío cuenta con el título de **Tecnólogo en Análisis y Desarrollo de Software** del **SENA (Servicio Nacional de Aprendizaje)**, cursado en el periodo **2023 - 2026**.
+Rubén Darío suma **4.122 horas certificadas** con evaluación promedio de **4.5 / 5.0** en el **SENA (Regional Antioquia)**:
 
-Durante su formación técnica se especializó en:
-- **Ciclo de vida completo del software:** Planificación, análisis, diseño, codificación, pruebas e implantación.
-- **Ingeniería de software:** Modelado de requisitos, patrones de diseño y buenas prácticas.
-- **Bases de datos:** Diseño relacional, normalización, optimización de consultas en PostgreSQL/MySQL y almacenamiento NoSQL.
-- **Pruebas y Calidad:** Ejecución de pruebas unitarias y aseguramiento de la calidad de software.`
+1. **Tecnólogo en Análisis y Desarrollo de Software** (3.984 horas · 2023 – 2026 · Reg. \`107108899\`) — Ciclo completo: requisitos, diseño, desarrollo frontend/backend/BD, calidad, implantación y etapa práctica.
+2. **Formulación y Evaluación de Proyectos** (48 horas · Jun 2026 · Reg. \`113571066\`).
+3. **Manejo del Estrés Laboral** (50 horas · Dic 2025 · Reg. \`109237910\`).
+4. **Curso Introductorio a la Formación Profesional Integral** (40 horas · Oct 2023 · Reg. \`94171080\`).
+
+Puedes revisar cada credencial y sus códigos de verificación en la sección **Certificaciones** del portafolio.`
   },
   {
     keywords: ['repuestos salazar', 'repuestos', 'salazar', 'inventario', 'automotrices'],
@@ -208,7 +209,7 @@ Información oficial de Rubén Darío Salazar:
 - Ubicación: Medellín, Colombia (Disponible remoto 100% o presencial/híbrido en Medellín).
 - Contacto: Teléfono/WhatsApp +57 312 891 4563. Email: rubendario50cent@gmail.com. GitHub: DarioSC00. LinkedIn: rubén-dario-salazar-cuero-39867125a
 - Habilidades clave: React (Hooks), Next.js, Node.js, FastAPI, Python, Flutter & Dart (Móvil), SQL (MySQL/PostgreSQL), NoSQL (MongoDB), Docker, Git/Scrum.
-- Educación: Tecnólogo en Análisis y Desarrollo de Software en el SENA (2023 - 2026).
+- Educación: Tecnólogo en Análisis y Desarrollo de Software en el SENA (2023 - 2026, 3.984 horas, Eval 4.5) + cursos certificados SENA en Formulación y Evaluación de Proyectos (48 h), Manejo del Estrés Laboral (50 h) y Formación Profesional Integral (40 h). Total: 4.122 horas certificadas.
 - Experiencia: Junior Software Developer Intern en Lynxus Solutions (EPAM) de Oct 2025 a Abr 2026, haciendo APIs REST, Docker, SQL/NoSQL, React y Scrum.
 - Idioma: Inglés B1 (Lectura técnica fluida, documentación, redacción).
 - Disponibilidad: Inmediata para contratación o proyectos freelance.

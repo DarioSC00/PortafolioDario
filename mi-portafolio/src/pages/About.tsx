@@ -1,5 +1,6 @@
 import { Icon } from '@iconify/react'
 import { BriefcaseIcon, AcademicCapIcon, GlobeAltIcon, HeartIcon } from '@heroicons/react/24/solid'
+import CertificationsSection from '../components/certifications/CertificationsSection'
 
 const achievements = [
   { icon: 'mdi:cellphone-link', label: 'Flutter (Móvil)' },
@@ -152,6 +153,14 @@ export default function About() {
           ))}
         </div>
       </div>
+
+      <CertificationsSection
+        eyebrow="Certificaciones SENA"
+        title="Credenciales académicas y cursos aprobados."
+        description="Haz clic en «Ver detalles» en cualquier tarjeta para consultar competencias, intensidad horaria, evaluación y códigos de verificación."
+        showStats={false}
+        showFilter={false}
+      />
     </section>
   )
 }
