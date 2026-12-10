@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Icon } from '@iconify/react'
 import { XMarkIcon } from '@heroicons/react/24/solid'
@@ -18,24 +18,28 @@ export default function CertificationDetailModal({
   certification,
   onClose,
 }: CertificationDetailModalProps) {
-  const [visible, setVisible] = useState(open)
   const [closing, setClosing] = useState(false)
+  const isRendered = Boolean((open || closing) && certification)
+
+  const handleClose = useCallback(() => {
+    setClosing(true)
+    setTimeout(() => {
+      setClosing(false)
+      onClose()
+    }, 240)
+  }, [onClose])
 
   useEffect(() => {
-    if (open) {
-      setVisible(true)
-      document.body.style.overflow = 'hidden'
-    }
-  }, [open])
+    if (!isRendered) return
 
-  useEffect(() => {
-    if (!visible) {
+    document.body.style.overflow = 'hidden'
+    return () => {
       document.body.style.overflow = ''
     }
-  }, [visible])
+  }, [isRendered])
 
   useEffect(() => {
-    if (!visible) return
+    if (!isRendered) return
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') {
@@ -45,19 +49,9 @@ export default function CertificationDetailModal({
 
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [visible])
+  }, [isRendered, handleClose])
 
-  function handleClose() {
-    setClosing(true)
-    setTimeout(() => {
-      setClosing(false)
-      setVisible(false)
-      document.body.style.overflow = ''
-      onClose()
-    }, 240)
-  }
-
-  if (!visible || !certification) return null
+  if (!isRendered || !certification) return null
 
   const categoryMeta = CERTIFICATION_CATEGORY_META[certification.category]
 
